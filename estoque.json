@@ -1,0 +1,118 @@
+{
+    "celulares": [
+        {
+            "id": 1,
+            "categoria": "celulares",
+            "nome_produto": "S22",
+            "quantidade_produto": 10,
+            "preco_custo_produto": 2.200,
+            "preco_venda_produto": 1.999,
+            "fornecedor_produto": "Samsung",
+            "data_entrega_produto": "2025-06-03",
+            "estoque_minimo_produto": 50
+        },
+        {
+            "id": 2,
+            "categoria": "celulares",
+            "nome_produto": "moto g75",
+            "quantidade_produto": 0,
+            "preco_custo_produto": 2.399,
+            "preco_venda_produto": 1.890,
+            "fornecedor_produto": "Motorola",
+            "data_entrega_produto": "2025-06-03",
+            "estoque_minimo_produto": 50
+        },
+        {
+            "id": 3,
+            "categoria": "celulares",
+            "nome_produto": "Iphone 16",
+            "quantidade_produto": 0,
+            "preco_custo_produto": 7.799,
+            "preco_venda_produto": 6.999,
+            "fornecedor_produto": "Apple",
+            "data_entrega_produto": "2025-06-03",
+            "estoque_minimo_produto": 100
+        }
+    ],
+    "notebooks": [
+        {
+            "id": 1,
+            "categoria": "notebooks",
+            "nome_produto": "Galaxy Book4 Intel",
+            "quantidade_produto": 0,
+            "preco_custo_produto": 3.894,
+            "preco_venda_produto": 3.799,
+            "fornecedor_produto": "Samsung",
+            "data_entrega_produto": "2025-06-04",
+            "estoque_minimo_produto": 50
+        },
+        {
+            "id": 2,
+            "categoria": "notebooks",
+            "nome_produto": "Gamer G15",
+            "quantidade_produto": 100,
+            "preco_custo_produto": 5.000,
+            "preco_venda_produto": 4.799,
+            "fornecedor_produto": "Dell",
+            "data_entrega_produto": "2025-06-04",
+            "estoque_minimo_produto": 50
+        },
+        {
+            "id": 3,
+            "categoria": "notebooks",
+            "nome_produto": "ExpertBook B1",
+            "quantidade_produto": 0,
+            "preco_custo_produto": 4.949,
+            "preco_venda_produto": 4.699,
+            "fornecedor_produto": "ASUS",
+            "data_entrega_produto": "2025-06-04",
+            "estoque_minimo_produto": 50
+        },
+        {
+            "id": 4,
+            "categoria": "notebooks",
+            "nome_produto": "MacBook Air",
+            "quantidade_produto": 90,
+            "preco_custo_produto": 12.999,
+            "preco_venda_produto": 11.000,
+            "fornecedor_produto": "Apple",
+            "data_entrega_produto": "2025-06-04",
+            "estoque_minimo_produto": 50
+        }
+    ],
+    "computadores": [
+        {
+            "id": 1,
+            "categoria": "computadores",
+            "nome_produto": "Inspiron 24 All in One",
+            "quantidade_produto": 70,
+            "preco_custo_produto": 6.899,
+            "preco_venda_produto": 6.000,
+            "fornecedor_produto": "Dell",
+            "data_entrega_produto": "2025-06-05",
+            "estoque_minimo_produto": 100
+        },
+        {
+            "id": 2,
+            "categoria": "computadores",
+            "nome_produto": "Master D4300",
+            "quantidade_produto": 60,
+            "preco_custo_produto": 3.349,
+            "preco_venda_produto": 2.999,
+            "fornecedor_produto": "Positivo",
+            "data_entrega_produto": "2025-06-05",
+            "estoque_minimo_produto": 100
+        },
+        {
+            "id": 3,
+            "categoria": "computadores",
+            "nome_produto": "Imac Apple",
+            "quantidade_produto": 100,
+            "preco_custo_produto": 22.799,
+            "preco_venda_produto": 20.999,
+            "fornecedor_produto": "Apple",
+            "data_entrega_produto": "2025-06-05",
+            "estoque_minimo_produto": 50
+        }
+    ]
+}
