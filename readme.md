@@ -14,3 +14,17 @@ No sistema tem a funcionalidade de: adicionar produto, ver produtos, remover pro
 - Verificar produtos com quantidade abaixo do estoque mínimo para reposição.
 - Armazenamento persistente dos dados em arquivo JSON.
 - Interface de menu simples via terminal.
+
+# Como rodar o projeto
+1. Clone este repositório 
+2. Abra a pasta no VS Code
+3. Execute o arquivo com: 
+  ```bash
+  python gerenciadorEstoque.py
+
+
+## Tecnologias
+- Python
+- JSON (para armazenamento de dados.)
+
+
